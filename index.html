@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<head>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    button{
+        height: 45px;
+        width: fit-content;
+        border: none;
+        cursor: pointer;
+        padding: 12px;
+        background-color: red;
+        color: white;
+        font-size: 20px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        border-radius: 10px;
+    }
+</style>
+
+<body>
+    <center>
+        <button onclick="generateOtp()">Generate OTP</button>
+        <h1 id="result"></h1>
+    </center>
+
+
+    <script>
+        function generateOtp(){
+            document.getElementById('result').innerHTML = 203690+ Math.floor(Math.random() * 1000)
+        }
+    </script>
+</body>
+</html>
